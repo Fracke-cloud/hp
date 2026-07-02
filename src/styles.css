@@ -1,0 +1,43 @@
+:root {
+  --paper: #f7f5ee;
+  --card: #ffffff;
+  --ink: #1c2733;
+  --dim: #6b7684;
+  --line: #ddd8c9;
+  --mark: #ffe24a;
+  --mark-ink: #8a6d00;
+  --green: #1e8a5a;
+  --green-bg: #e8f5ee;
+  --red: #c7402d;
+  --red-bg: #fbeae6;
+  --blue: #27538f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Spline Sans", system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.mono {
+  font-family: "Spline Sans Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+button { font-family: inherit; cursor: pointer; }
+button:disabled { cursor: default; }
+button:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
